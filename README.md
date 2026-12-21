@@ -14,3 +14,16 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+I'm a developer interested in building things with code.
+### Currently
+- Learning and exploring JavaScript.
+- Working on personal projects.
+- Exploring programming concepts and improving my development workflow.
+
+### Technologies
+- JavaScript
+- HTML
+- CSS
+
+### Projects
+More projects coming soon!
